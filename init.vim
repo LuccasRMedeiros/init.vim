@@ -6,7 +6,7 @@ set tabstop=4
 set shiftwidth=4
 set expandtab
 set number
-set mouse=a
+set mouse=
 set autoindent
 set foldmethod=manual
 set foldlevelstart=99
@@ -19,11 +19,14 @@ set showmatch
 
 " Plugins
 call plug#begin()
+    Plug 'rust-lang/rust.vim'
+
     Plug 'scrooloose/nerdtree'
     Plug 'scrooloose/nerdcommenter'
     Plug 'majutsushi/tagbar'
     Plug 'EdenEast/nightfox.nvim'
 
+    " The following are instructions directly taken from hrsh7th
     Plug 'neovim/nvim-lspconfig'
     Plug 'hrsh7th/cmp-nvim-lsp'
     Plug 'hrsh7th/cmp-buffer'
