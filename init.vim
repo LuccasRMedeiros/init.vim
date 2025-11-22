@@ -4,7 +4,7 @@ set cc=80
 set nowrap
 set tabstop=4
 set shiftwidth=4
-set expandtab
+set noexpandtab
 set number
 set mouse=
 set autoindent
