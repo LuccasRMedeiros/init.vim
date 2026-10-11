@@ -75,7 +75,7 @@ lua <<EOF
   local lspconfig = require('lspconfig')
   lspconfig.ccls.setup {
     init_options = {
-      compilationDatabaseDirectory = "build",
+      compilationDatabaseDirectory = "./build",
       cache = {
         directory = ".ccls-cache";
       };
